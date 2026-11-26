@@ -5,7 +5,7 @@
 
 // Estilos principales.
 import "./css/style.css";
-import logoSigeco from "./icons/iconpagina.jpg";
+import logoSigeco from "./Icons/iconpagina.jpg";
 // Conexión con Supabase.
 import { supabase } from "./js/supabase.js";
 
